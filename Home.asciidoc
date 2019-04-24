@@ -2,9 +2,9 @@ image::./images/devonfw-shop-floor-arch.png[]
 
 == Devon Shop Floor for Production Line
 
-* link:devonfw-shop-floor-4-production-line[Introduction]
-* link:devonfw-shop-floor-4-production-line-environment[Instance set up]
-// * link:devonfw-shop-floor-4-production-line-jenkinsfiles[Jenkinsfile(s)]
+* link:devonfw-shop-floor-4-production-line.asciidoc[Introduction]
+* link:devonfw-shop-floor-4-production-line-environment.asciidoc[Instance set up]
+// * link:devonfw-shop-floor-4-production-line-jenkinsfiles.asciidoc[Jenkinsfile(s)]
 
 == Devon Shop Floor for Docker
 
